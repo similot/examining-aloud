@@ -48,6 +48,7 @@ table {
 }
 
 :root {
+    /* colours */
     --indigo-800: #421869;
     --indigo-700: #491A74;
     --purple-500: #721CB8;
@@ -58,6 +59,13 @@ table {
     --yellow-green-500: #80C423;
     --forest-green: #509724;
     --emerald: #1F6924;
+
+    /* spacing */
+    --padding-100: ;
+    --padding-300: ;
+    --padding-400: ;
+    --padding-500: ;
+    --padding-600: ;
 }
 
 /* nav bar */
