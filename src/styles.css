@@ -46,3 +46,21 @@ table {
 	border-collapse: collapse;
 	border-spacing: 0;
 }
+
+:root {
+    --indigo-800: #421869;
+    --indigo-700: #491A74;
+    --purple-500: #721CB8;
+    --lavender-400: #995BD5;
+    --lavender-200: #BF99F2;
+
+    --yellow-green-400: #8EDF34;
+    --yellow-green-500: #80C423;
+    --forest-green: #509724;
+    --emerald: #1F6924;
+}
+
+/* nav bar */
+.nav-bar {
+    background-color: purple;
+}
