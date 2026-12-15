@@ -1,0 +1,17 @@
+import path from "node:path";
+
+export default {
+    mode: "development",
+    entry: "./src/index.html",
+    output: {
+        module: true,
+        path: path.resolve(import.meta.dirname, "dist"),
+        clean: true,
+    },
+    devtool: "eval-source-map",
+    devServer: {
+        watchFiles: ["./src/index.html"],
+        port: 3000,
+        open: true,
+    },
+};
