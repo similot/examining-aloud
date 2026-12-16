@@ -49,11 +49,13 @@ table {
 
 :root {
     /* colours */
+    --indigo-900: #270f3d;
     --indigo-800: #421869;
     --indigo-700: #491A74;
     --purple-500: #721CB8;
     --lavender-400: #995BD5;
     --lavender-200: #BF99F2;
+    --lavender-50: #F8F3FF;
 
     --yellow-green-400: #8EDF34;
     --yellow-green-500: #80C423;
@@ -61,14 +63,35 @@ table {
     --emerald: #1F6924;
 
     /* spacing */
-    --padding-100: ;
-    --padding-300: ;
-    --padding-400: ;
-    --padding-500: ;
-    --padding-600: ;
+    --padding-100: 0.25rem;
+    --padding-300: 0.5rem;
+    --padding-400: 1rem;
+    --padding-450: 1.5rem;
+    --padding-500: 2rem;
+    --padding-600: 4rem;
 }
 
 /* nav bar */
 .nav-bar {
-    background-color: purple;
+    background-color: var(--indigo-700);
+    padding: var(--padding-450);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-container {
+    border: 5px solid var(--lavender-50);
+    border-radius: 100px;
+    width: 4rem;
+    height: 4rem;
+}
+
+.nav-book-btn {
+    border: none;
+    font-size: 1.4rem;
+    padding: 0.5rem 2rem;
+    background-color: var(--lavender-50);
+    color: var(--indigo-900);
+    cursor: pointer;
 }
