@@ -12,7 +12,6 @@ export default {
     devServer: {
         watchFiles: ["./src/index.html"],
         port: 3000,
-        open: true,
     },
     module: {
         rules: [
