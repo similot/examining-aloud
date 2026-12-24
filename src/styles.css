@@ -139,7 +139,7 @@ table {
     /* colours */
     --indigo-900: #270f3d;
     --indigo-800: #421869;
-    --indigo-700: #491A74;
+    --indigo-underline: #673c90;
     --purple-500: #721CB8;
     --lavender-400: #995BD5;
     --lavender-200: #a178d7;
@@ -149,6 +149,7 @@ table {
     --yellow-green-500: #99d798;
     --forest-green: #509724;
     --emerald: rgb(31, 105, 36);
+    --green-text: rgb(0, 104, 0);
 
     /* spacing */
     --padding-100: 0.25rem;
@@ -159,20 +160,38 @@ table {
     --padding-600: 4rem;
 }
 
-h2 {
+.section-heading {
     font-family: serif;
+    font-size: 3.5rem;
+    margin-bottom: 2rem;
+    color: var(--green-text);
+
+    position: relative;
+    width: fit-content;
 }
 
-section {
+.section-heading::after {
+    content: '';
+    position: absolute;
+    bottom: -0.5rem;
+    left: var(--line-position, 20%);
+    width: var(--line-width, 1.2em);
+    height: 3px;
+    background-color: var(--indigo-underline);
+}
+
+.main-section {
     font-family: sans-serif;
     font-size: 1.2rem;
-    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     padding: 2rem 6rem;
 }
 
 /* nav bar */
 .nav-bar {
-    background-color: var(--indigo-700);
+    background-color: var(--indigo-underline);
     padding: var(--padding-450);
     display: flex;
     justify-content: space-between;
@@ -351,14 +370,14 @@ section {
     color: var(--yellow-green-500);
 }
 
-.hero-book-btn:hover + .icon {
+.hero-book-btn:hover+.icon {
     border: 4px solid;
     right: -25%;
     z-index: 1;
     color: var(--yellow-green-500)
 }
 
-.hero-book-btn:hover + .icon svg {
+.hero-book-btn:hover+.icon svg {
     fill: var(--yellow-green-500);
 }
 
